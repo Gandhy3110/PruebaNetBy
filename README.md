@@ -13,12 +13,12 @@
 
 ## Ejecucion del Backend
 - Ejecutar el script de base de datos
-- Abrir la solucion encontrada en ServicioProductos/SistemaInventarios
+- Abrir la solucion encontrada en Backend/SistemaInventarios
 - Asegurarse que el proyecto de inicio sea SistemaInventarios.ProductosApi
 - Revisar que el archivo SistemaInventarios.ProductosApi/appsettings.json en DefaultConnection tenga la cadena de conexion a la base de datos que se va a utilizar
 - En caso de querer cambiar los puertos del API (no recomendable) ir a SistemaInventarios.ProductosApi/Properties/launchSettings y cambiarlos en applicationUrl
 - Correr la aplicacion en https (https://localhost:7040)
-- Abrir la solucion encontrada en ServicioTransacciones/SistemaInventarioTransacciones
+- Abrir la solucion encontrada en Backend/SistemaInventarioTransacciones
 - Asegurarse que el proyecto de inicio sea SistemaInventarioTransacciones.Api
 - Revisar que el archivo SistemaInventarioTransacciones.Api/appsettings.json en DefaultConnection tenga la cadena de conexion a la base de datos que se va a utilizar
 - En caso de querer cambiar los puertos del API (no recomendable) ir a SistemaInventarioTransacciones.Api/Properties/launchSettings y cambiarlos en applicationUrl
@@ -26,7 +26,7 @@
 - Se le quito el swagger, funciona con endpoints
 
 ## Ejecucion del FrontEnd
-- El proyecto se encuentra en FrontEnd/SistemaInventarioFront/sistema-inventario
+- El proyecto se encuentra en FrontEnd/sistema-inventario
 - En caso de cambiar los puertos de los apis sistema-inventario/src/app/services/common/global.ts cambiar urlProductos o urlTransacciones dado el caso
 - Abrir en una terminal el proyecto
 - Ejecutar npm install 
