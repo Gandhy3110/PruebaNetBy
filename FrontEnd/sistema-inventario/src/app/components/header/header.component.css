@@ -1,0 +1,25 @@
+.nav-btn {
+  background-color: transparent;
+  border: 1px solid transparent;
+  color: #212529;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+/* Botón activo */
+.active-nav {
+  background-color: #212529;
+  color: #fff !important;
+  border-color: #212529;
+}
+
+/* Hover del activo */
+.active-nav:hover {
+  background-color: #1a1e21;
+  border-color: #1a1e21;
+}
+
+/* Hover del inactivo */
+.nav-btn:not(.active-nav):hover {
+  background-color: #f8f9fa;
+}
